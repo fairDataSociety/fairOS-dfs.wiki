@@ -22,3 +22,12 @@ information from the data. In this scope, there are two kinds of actors that nee
    -  A Documents store (insert a json doc and index on specific fields to query) 
 
 
+#### Roadmap
+- Two person DH secret exchange (to share files, pods to a single user)
+- Extended Triple Diffie-Hellmann (X3DH) Key exchange for group secret exchange( to comment on some one else post, to add to a common Data structure)
+- Feeds - Series ( to store a list of events like posts, emails etc)
+- Feeds - Aggregate (for consolidating events like a distributed counter)
+- One user KV store (file formats like levelDB)
+- Multi user KV store (using trie with feeds as nodes) 
+- Documents indexes for KV stores
+
